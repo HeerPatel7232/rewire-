@@ -1,4 +1,4 @@
-- Rewire System
+- <b>Rewire System
 
 A scalable backend system built using Spring Boot that manages structured business workflow data through REST APIs. The system is designed to organize incoming data into consistent, validated entities and maintain clean relational structures for reliable data operations.
 
